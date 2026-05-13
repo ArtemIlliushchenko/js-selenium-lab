@@ -1,0 +1,26 @@
+{
+  "name": "js-selenium-lab",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha test/**/*.js --timeout 30000 --reporter allure-mocha"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArtemIlliushchenko/js-selenium-lab.git"
+  },
+  "keywords": [],
+  "author": "Artem Illyushchenko <artemillushchenko30@gmail.com>",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ArtemIlliushchenko/js-selenium-lab/issues"
+  },
+  "homepage": "https://github.com/ArtemIlliushchenko/js-selenium-lab#readme",
+  "dependencies": {
+    "allure-mocha": "^3.8.0",
+    "mocha": "^11.7.5",
+    "selenium-webdriver": "^4.44.0"
+  }
+}
